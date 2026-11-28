@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://zenquotes.io/img/napoleon-hill.jpg"
-  author: "Napoleon Hill"
-  text: "It takes half your life before you discover life is a do-it-yourself project."
+  image: "https://zenquotes.io/img/aristophanes.jpg"
+  author: "Aristophanes"
+  text: "High thoughts must have high language."
 
 menu:
     main:
