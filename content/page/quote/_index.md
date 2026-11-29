@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://zenquotes.io/img/aristophanes.jpg"
-  author: "Aristophanes"
-  text: "High thoughts must have high language."
+  image: "https://zenquotes.io/img/kenneth-branagh.jpg"
+  author: "Kenneth Branagh"
+  text: "My definition of success is control."
 
 menu:
     main:
