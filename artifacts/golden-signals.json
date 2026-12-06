@@ -1,14 +1,14 @@
 {
   "latency": {
-    "http_req_duration_p95": 10.3059158,
-    "gs_latency_p95": 10.3058898
+    "http_req_duration_p95": 10.26802,
+    "gs_latency_p95": 10.267829049999998
   },
   "traffic": {
-    "http_reqs_count": 176953,
-    "data_received_bytes": 5160930365,
-    "data_sent_bytes": 35770771,
+    "http_reqs_count": 177561,
+    "data_received_bytes": 5182906646,
+    "data_sent_bytes": 35777251,
     "pages_discovered": 50,
-    "pages_tested": 176952
+    "pages_tested": 177560
   },
   "errors": {
     "http_req_failed_rate": 0,
@@ -16,13 +16,13 @@
     "gs_error_rate": 0
   },
   "saturation": {
-    "vus": 3,
+    "vus": 2,
     "vus_max": 100,
-    "iteration_duration_p95": 959.3069795999994,
-    "gs_iteration_p95": 959
+    "iteration_duration_p95": 957.0701111,
+    "gs_iteration_p95": 957
   },
   "http_status_codes": {
-    "200": 176952,
+    "200": 177560,
     "204": 0,
     "301": 0,
     "302": 0,
@@ -38,7 +38,7 @@
     "other": 0
   },
   "http_status_families": {
-    "2xx": 176952,
+    "2xx": 177560,
     "3xx": 0,
     "4xx": 0,
     "5xx": 0
