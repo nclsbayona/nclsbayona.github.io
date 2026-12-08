@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Bernardbaruch.jpg"
-  author: "Bernard Baruch"
-  text: "Be who you are and say what you feel, because those who mind don't matter, and those who matter don't mind."
+  image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Nikola_Tesla_holding_bulb.jpg/120px-Nikola_Tesla_holding_bulb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  author: "Nikola Tesla"
+  text: "We crave for new sensations but soon become indifferent to them. The wonders of yesterday are today common occurrences"
 
 menu:
     main:
