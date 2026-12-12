@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Portrait_of_J._D._Rockefeller.jpg"
-  author: "John D. Rockefeller"
-  text: "Don't be afraid to give up the good to go for the great."
+  image: "https://zenquotes.io/img/james-matthew-barrie.jpg"
+  author: "James Matthew Barrie"
+  text: "Nothing is really work unless you would rather be doing something else."
 
 menu:
     main:
