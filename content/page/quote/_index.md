@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Gautama_Buddha_11.jpg/960px-Gautama_Buddha_11.jpg"
-  author: "Buddha"
-  text: "What we think, we become."
+  image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paulo_Coelho_square-cropped.jpg/250px-Paulo_Coelho_square-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  author: "Paulo Coelho"
+  text: "Fortunate are those who take the first steps."
 
 menu:
     main:
