@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://static.vecteezy.com/system/resources/previews/000/566/866/original/vector-person-icon.jpg"
-  author: "Epictetus"
-  text: "Keep company only with people who uplift you."
+  image: "https://zenquotes.io/img/robert-kiyosaki.jpg"
+  author: "Robert Kiyosaki"
+  text: "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."
 
 menu:
     main:
