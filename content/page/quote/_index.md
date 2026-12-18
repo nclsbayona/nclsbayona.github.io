@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://zenquotes.io/img/robert-kiyosaki.jpg"
-  author: "Robert Kiyosaki"
-  text: "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."
+  image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/SenecaELWI.jpg"
+  author: "Seneca"
+  text: "Luck is what happens when preparation meets opportunity."
 
 menu:
     main:
