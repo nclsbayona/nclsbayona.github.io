@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Aristotle_in_Nuremberg_Chronicle.svg/250px-Aristotle_in_Nuremberg_Chronicle.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  author: "Aristotle"
-  text: "Those who know, do. Those that understand, teach."
+  image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/SenecaELWI.jpg"
+  author: "Seneca"
+  text: "Luck is what happens when preparation meets opportunity."
 
 menu:
     main:
