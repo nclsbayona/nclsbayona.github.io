@@ -5,8 +5,8 @@ layout: "quote"
 
 quote:
   image: "https://static.vecteezy.com/system/resources/previews/000/566/866/original/vector-person-icon.jpg"
-  author: "Mark Twain"
-  text: "Never argue with stupid people, they will drag you down to their level and then beat you with experience."
+  author: "David Goggins"
+  text: "Don’t let fear, low self-esteem and the negative voices hold you back from your true destiny."
 
 menu:
     main:
