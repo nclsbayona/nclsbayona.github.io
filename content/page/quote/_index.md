@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://static.vecteezy.com/system/resources/previews/000/566/866/original/vector-person-icon.jpg"
-  author: "David Goggins"
-  text: "Don’t let fear, low self-esteem and the negative voices hold you back from your true destiny."
+  image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Marcus_Aurelius_CLEMresize.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  author: "Marcus Aurelius"
+  text: "To love only what happens, what was destined. No greater harmony."
 
 menu:
     main:
