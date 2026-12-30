@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://static.vecteezy.com/system/resources/previews/000/566/866/original/vector-person-icon.jpg"
-  author: "Epictetus"
-  text: "Keep company only with people who uplift you."
+  image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Oprah_Winfrey_cropped.jpg/120px-Oprah_Winfrey_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  author: "Oprah Winfrey"
+  text: "The more you praise and celebrate your life, the more there is in life to celebrate."
 
 menu:
     main:
