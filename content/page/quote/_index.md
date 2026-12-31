@@ -4,9 +4,9 @@ slug: "quote"
 layout: "quote"
 
 quote:
-  image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Oprah_Winfrey_cropped.jpg/120px-Oprah_Winfrey_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  author: "Oprah Winfrey"
-  text: "The more you praise and celebrate your life, the more there is in life to celebrate."
+  image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rep_Robert_Greene_State_of_NH_Pic.jpg/250px-Rep_Robert_Greene_State_of_NH_Pic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  author: "Robert Greene"
+  text: "Become your own worst critic; see your work as if through the eyes of others."
 
 menu:
     main:
